@@ -1,5 +1,5 @@
 [project]
-name = "pcm"
+name = "iflow-mcp_pcm"
 version = "0.1.0"
 description = "MCP for reverse engineering"
 readme = "README.md"
@@ -18,4 +18,4 @@ requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
 
 [project.scripts]
-pcm = "pcm.server:main"
+pcm = "server:main"
